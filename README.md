@@ -1,1 +1,0 @@
-# bubai-sail-hotel
